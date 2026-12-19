@@ -8,7 +8,7 @@ authors:
 date: 2025-12-01
 category: preprints
 pdf: ballotbot.pdf
-paperurl: /publications/ballotbot.pdf
+paperurl: /publications/ballotbot/ballotbot.pdf
 ---
 
 Guillermo Rafael Montes de Oca, Lucía Mercedes Paredes Blanco, Andrés Felipe Castañeda Ruiz, Noelia Carmen Fuentes Robles

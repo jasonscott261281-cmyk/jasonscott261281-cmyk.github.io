@@ -9,7 +9,7 @@ authors:
 date: 2026-12-01
 category: preprints
 pdf: chromatrain.pdf
-paperurl: /publications/chromatrain.pdf
+paperurl: /publications/chromatrain/chromatrain.pdf
 ---
 
 Callum Reid Ellsworth, Anika Louise Banerjee, Matthew Elias Corbett, Sahana Priyanka Fernando, Oliver James Merriweather

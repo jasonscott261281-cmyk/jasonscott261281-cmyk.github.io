@@ -9,7 +9,7 @@ authors:
 date: 2026-12-01
 category: preprints
 pdf: epidemo.pdf
-paperurl: /publications/epidemo.pdf
+paperurl: /publications/epidemo/epidemo.pdf
 ---
 
 Dimas Arya Prakoso, Sekar Ayu Wulandari, Bagas Mahendra Putra, Citra Puspita Lestari, Fajar Rizky Ramadhan

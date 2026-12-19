@@ -9,7 +9,7 @@ authors:
 date: 2026-12-01
 category: preprints
 pdf: queueadapt.pdf
-paperurl: /publications/queueadapt.pdf
+paperurl: /publications/queueadapt/queueadapt.pdf
 ---
 
 Álvaro Miguel Santamaría Rueda, Irene Lucía Valcárcel Martín, Sergio Daniel Rebollo Prieto, Marta Isabel Herrero Gil, Pablo Andrés Villanueva Sanz

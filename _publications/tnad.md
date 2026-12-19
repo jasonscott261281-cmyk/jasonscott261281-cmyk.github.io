@@ -10,7 +10,7 @@ authors:
 date: 2026-12-19
 category: preprints
 pdf: tnad.pdf
-paperurl: /publications/tnad.pdf
+paperurl: /publications/tnad/tnad.pdf
 ---
 
 Malcolm Everett Huxley, Aaliyah Noor Whitestone, Rafael Ignacio Montoya, Beatrix Louise Calder, Cyrus Nathaniel Vaughn, Helena Sofia Markovic

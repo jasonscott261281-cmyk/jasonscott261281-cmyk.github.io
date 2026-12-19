@@ -10,7 +10,7 @@ authors:
 date: 2026-12-01
 category: preprints
 pdf: banditreplay.pdf
-paperurl: /publications/banditreplay.pdf
+paperurl: /publications/banditreplay/banditreplay.pdf
 ---
 
 Nicolás Esteban Alarcón Figueroa, Daniela Paz Mardones Silva, Cristóbal Andrés Oyarzún Riquelme, Javiera Belén San Martín Lagos, Tomás Ignacio Cifuentes Vera, Emilia Fernanda Jara Contreras

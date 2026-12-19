@@ -9,7 +9,7 @@ authors:
 date: 2026-12-01
 category: preprints
 pdf: bard.pdf
-paperurl: /publications/bard.pdf
+paperurl: /publications/bard/bard.pdf
 ---
 
 Kavindu Lakshan Jayawardena, Tharushi Imalka Wijesinghe, Dinuka Pasan Abeyratne, Nethmi Sewwandi Perera, Ashen Madhuranga Fernando

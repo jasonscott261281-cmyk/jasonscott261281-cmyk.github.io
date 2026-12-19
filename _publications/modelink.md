@@ -9,7 +9,7 @@ authors:
 date: 2025-12-01
 category: preprints
 pdf: modelink.pdf
-paperurl: /publications/modelink.pdf
+paperurl: /publications/modelink/modelink.pdf
 ---
 
 Nolan Patrick Westbrook, Safiya Mariam El-Amin, Ethan Miles Carroway, Kavita Renu Bhatnagar, Dominic Fraser Callow
