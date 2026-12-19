@@ -8,7 +8,7 @@ authors:
 date: 2026-12-01
 category: preprints
 pdf: jga.pdf
-paperurl: /publications/jga/jga.pdf
+paperurl: /publications/jga.pdf
 ---
 
 Alexander Hugh Merrivale, Kiara Simone Bellamy, Nathaniel Owen Ashcombe, Meera Anjali Chandran
