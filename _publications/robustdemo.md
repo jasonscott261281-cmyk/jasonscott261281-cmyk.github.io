@@ -8,7 +8,7 @@ authors:
 date: 2026-12-19
 category: preprints
 pdf: robustdemo.pdf
-paperurl: /publications/robustdemo/robustdemo.pdf
+paperurl: /publications/robustdemo.pdf
 ---
 
 Étienne Marc-Antoine Gagnon, Maëlle Sophie Desrochers, Félix Olivier Beaulieu, Amélie Florence Bouchard

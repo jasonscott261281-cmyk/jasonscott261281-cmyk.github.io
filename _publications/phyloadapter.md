@@ -11,7 +11,7 @@ authors:
 date: 2025-12-01
 category: preprints
 pdf: phyloadapter.pdf
-paperurl: /publications/phyloadapter/phyloadapter.pdf
+paperurl: /publications/phyloadapter.pdf
 ---
 
 Mitchell Rowan Ashbury, Priya Anjali Reddy, Lachlan George Fairweather, Bridget Elise Carmichael, Arjun Neil Chatterjee, Madeleine Rose Kearney, Connor James Whitely
