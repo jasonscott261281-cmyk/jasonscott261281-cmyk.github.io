@@ -8,7 +8,7 @@ authors:
 date: 2026-12-01
 category: preprints
 pdf: mfsbo.pdf
-paperurl: /publications/mfsbo/mfsbo.pdf
+paperurl: /publications/mfsbo.pdf
 ---
 
 Mauricio Alejandro Téllez Cárdenas, Ximena Isabel Robledo Vargas, Emiliano Cruz Valenzuela, Renata Lucía Pacheco Solís

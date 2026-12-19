@@ -11,7 +11,7 @@ authors:
 date: 2026-12-01
 category: preprints
 pdf: gfap.pdf
-paperurl: /publications/gfap/gfap.pdf
+paperurl: /publications/gfap.pdf
 ---
 
 Takumi Shibasaki, Misaki Endo, Kaito Sugawara, Nanako Hoshino, Yuto Kanzaki, Rina Matsukawa, Satoshi Kurose
