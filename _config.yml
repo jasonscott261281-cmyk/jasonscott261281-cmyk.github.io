@@ -9,14 +9,14 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Your Name / Site Title"
+title                    : "Jason Scott, PhD."
 title_separator          : "-"
-name                     : &name "Your Name"
-description              : &description "Your Name's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
-url                      : https://academicpages.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
+name                     : &name "Jason Scott, PhD."
+description              : &description "I am a Staff Machine Learning Researcher at NVIDIA working in Marco Pavone's group on the intersection of large vision language models and robotics. Before that, I completed my MSc. (Thesis) at University of Waterloo. Prior to Waterloo, I worked at TRI for 2 years as a Research Engineer (Computer Vision). In 2019, I completed my undergrad Computer Science from Simon Fraiser University, where I worked on Class Imbalance."   # Update this with a general description of your site, this is the default if not overridden by a page
+url                      : https://jasonscott261281-cmyk.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "academicpages/academicpages.github.io"
+repository               : "jasonscott261281-cmyk/jasonscott261281-cmyk.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
