@@ -9,10 +9,10 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Jason Scott, PhD."
+title                    : "Jason Scott"
 title_separator          : "-"
-name                     : &name "Jason Scott, PhD."
-description              : &description "I am a Staff Machine Learning Researcher at NVIDIA working in Marco Pavone's group on the intersection of large vision language models and robotics. Before that, I completed my PhD. and MSc. (Thesis) at University of Waterloo. Prior to Waterloo, I worked at TRI for 2 years as a Research Engineer (Computer Vision). In 2019, I completed my undergrad Computer Science from Simon Fraiser University, where I worked on Class Imbalance."   # Update this with a general description of your site, this is the default if not overridden by a page
+name                     : &name "Jason Scott"
+description              : &description "Jason Scott is a Staff Machine Learning Researcher at NVIDIA working on large vision language models and robotics."
 url                      : https://jasonscott261281-cmyk.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -23,25 +23,25 @@ repository               : "jasonscott261281-cmyk/jasonscott261281-cmyk.github.i
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
-  name             : "Your Sidebar Name"
+  avatar           : # filename of a photo in /images/
+  name             : "Jason Scott, PhD"
   pronouns         : # example: "she/her"  
-  bio              : "Short biography for the left-hand sidebar"
-  location         : "Earth"
-  employer         : "Red Brick University"
+  bio              : "Staff Machine Learning Researcher working on vision language models and robotics"
+  location         :
+  employer         : "NVIDIA"
   uri              : # URL
-  email            : "none@example.org" 
+  email            :
 
   # Academic websites
   academia         : # URL
   arxiv            : # URL - Update with the correct link to your profile
-  googlescholar    : "https://scholar.google.com/citations?user=PS_CX0AAAAAJ"
+  googlescholar    : # URL
   inspire-hep      : # URL
   impactstory      : # URL
-  orcid            : "https://orcid.org/yourorcidurl"
+  orcid            : # URL
   semantic         : # URL
   ssrn             : # URL
-  pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
+  pubmed           : # URL
   researchgate     : # URL
   scopus           : # URL
   zotero           : # URL
@@ -51,13 +51,13 @@ author:
   bitbucket        : # Username - Update with your username on the site
   codepen          : # Username
   dribbble         : # Username
-  github           : "academicpages"
+  github           : "jasonscott261281-cmyk"
   kaggle           : # Username  
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
   # Social media
   artstation       : # Username
-  bluesky          : "bsky.app" # Replace this with you Bluesky username
+  bluesky          : # Username
   facebook         : # Username
   flickr           : # Username
   foursquare       : # Username
@@ -166,6 +166,9 @@ include:
   - _pages
   - files
 exclude:
+  - AGENTS.md
+  - docker-compose.yaml
+  - scripts
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
